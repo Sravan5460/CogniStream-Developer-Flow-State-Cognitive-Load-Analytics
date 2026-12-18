@@ -4,3 +4,12 @@ Problem statement
 
 Software development involves long periods of concentrated work, frequent task changes, interruptions, and coordination across tools. Developers and teams may find it difficult to see how these patterns affect their ability to focus and manage workload.
 Many existing activity measures count visible actions—such as commits, tickets, or time online—but do not explain the quality of a workflow. Used carelessly, activity 
+
+## Goals
+
+- Help developers understand their own work patterns.
+- Summarize focus blocks, interruptions, context changes, and breaks.
+- Allow optional, self-reported workload observations.
+- Show aggregate patterns that can help teams discuss workflow improvements.
+- Minimize collected data and make collection transparent and opt-in.
+- Avoid individual productivity rankings, performance scores, or claims to diagnose cognitive state.
