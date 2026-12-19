@@ -12,4 +12,4 @@ Many existing activity measures count visible actions—such as commits, tickets
 - Allow optional, self-reported workload observations.
 - Show aggregate patterns that can help teams discuss workflow improvements.
 - Minimize collected data and make collection transparent and opt-in.
-- Avoid individual productivity rankings, performance scores, or claims to diagnose cognitive 
+- Avoid individual productivity rankings, performance scores, or claims to diagnose cognitive state.
