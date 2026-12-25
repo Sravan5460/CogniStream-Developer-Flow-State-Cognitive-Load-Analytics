@@ -13,4 +13,4 @@ Many existing activity measures count visible actions—such as commits, tickets
 - Show aggregate patterns that can help teams discuss workflow improvements.
 - Minimize collected data and make collection transparent and opt-in.
 - Avoid individual productivity rankings, performance scores, or claims to diagnose cognitive state.
-- CogniStream aims to provide a reflective view of workflow patterns using explicitly collected, minimal data. It focuses on trends such as uninterrupted work blocks
+- CogniStream aims to provide a reflective view of workflow patterns using explicitly collected, minimal data. It focuses on trends such as uninterrupted work 
