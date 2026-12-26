@@ -24,4 +24,4 @@ GitHub / Jira / Slack / IDE Events → Apache Airflow → Python & Polars → Cl
 
 Technology Stack
 
-Python | Polars | Apache Airflow | ClickHouse | SQL | FastAPI | React | Tremor.js | GitHub
+Python | Polars | Apache Airflow | ClickHouse | SQL | FastAPI | React | Tremor.js | GitHub.
