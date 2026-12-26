@@ -13,4 +13,15 @@ Many existing activity measures count visible actions—such as commits, tickets
 - Show aggregate patterns that can help teams discuss workflow improvements.
 - Minimize collected data and make collection transparent and opt-in.
 - Avoid individual productivity rankings, performance scores, or claims to diagnose cognitive state.
-- CogniStream aims to provide a reflective view of workflow patterns using explicitly collected, minimal data. It focuses on trends such as uninterrupted work 
+- CogniStream aims to provide a reflective view of workflow patterns using explicitly collected, minimal data. It focuses on trends such as uninterrupted work
+ Example Use Case
+
+CogniStream can help identify whether automated CI/CD notifications frequently interrupt focused development sessions. Engineering teams can use these insights to improve notification timing and collaboration practices.
+
+Proposed Data Pipeline
+
+GitHub / Jira / Slack / IDE Events → Apache Airflow → Python & Polars → ClickHouse → FastAPI → React Dashboard
+
+Technology Stack
+
+Python | Polars | Apache Airflow | ClickHouse | SQL | FastAPI | React | Tremor.js | GitHub
