@@ -22,6 +22,6 @@ Proposed Data Pipeline
 
 GitHub / Jira / Slack / IDE Events → Apache Airflow → Python & Polars → ClickHouse → FastAPI → React Dashboard
 
-Technology Stack
+
 
 
