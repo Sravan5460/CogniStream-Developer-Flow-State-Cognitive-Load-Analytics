@@ -20,7 +20,7 @@ CogniStream can help identify whether automated CI/CD notifications frequently i
 
 Proposed Data Pipeline
 
-GitHub / Jira / Slack / IDE Events → Apache Airflow → Python & Polars → ClickHouse → FastAPI → React Dashboard
+GitHub / Jira / Slack / IDE Events → Apache Airflow → Python & Polars → ClickHouse → FastAPI 
 
 
 
