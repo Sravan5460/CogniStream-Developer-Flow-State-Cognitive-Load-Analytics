@@ -155,13 +155,7 @@ This project is built for portfolio and educational purposes.
 
 ```
 
-Once created, you can check it in GitHub after running:
-```powershell
-git add README.md
-git commit -m "Add project README"
-git push
-
-```
+Once created, you can c
 
 
 
