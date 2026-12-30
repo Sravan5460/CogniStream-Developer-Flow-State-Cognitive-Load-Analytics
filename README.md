@@ -155,7 +155,6 @@ This project is built for portfolio and educational purposes.
 
 ```
 
-Once created, you can c
 
 
 
