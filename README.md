@@ -151,9 +151,7 @@ Open the local URL printed by Vite (typically `http://localhost:5173`).
 ## License
 
 This project is built for portfolio and educational purposes.
-'@ | Set-Content -Path README.md -Encoding UTF8
-
-```
+'@ | Set-Content -Path README.md 
 
 
 
