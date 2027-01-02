@@ -146,7 +146,7 @@ Open the local URL printed by Vite (typically `http://localhost:5173`).
 | **Total Coding Hours** | 463.9 hrs | 585.0 hrs |
 | **Total Commits (Output)** | 416 | 628 |
 
-* **Takeaway**: Team A loses substantial peak focus time to unbatched `#ci-cd-alerts` between 10:00 and 12:00 UTC. Batching non-critical notifications into scheduled digests nearly doubles deep-flow blocks and cuts context-switching tax in half.
+* **Takeaway**: Team A loses substantial peak focus time to unbatched `#ci-cd-alerts` between 10:00 and 12:00 UTC. Batching non-critical notifications into scheduled digests nearly doubles deep-flow blocks and cuts 
 
 
 
